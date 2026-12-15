@@ -1,9 +1,9 @@
 [build]
-	command = "npm install && npm run build"
+	command = "npm ci && npm run build"
 	publish = "dist"
 
 [build.environment]
-	NODE_VERSION = "16"
+	NODE_VERSION = "24"
 	NPM_FLAGS = "--version" # stop npm auto install
 
 # Redirects
